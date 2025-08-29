@@ -1,0 +1,34 @@
+import { Route, Routes } from "react-router";
+import MainLayout from "../layouts/MainLayout";
+import frontRoutes from './frontRoutes'
+import Home from "../pages/Home";
+import TeachersList from "../pages/teachers/TeachersList";
+import Meeting from "../pages/Meeting";
+import TeachersForm from "../pages/teachers/TeachersForm";
+import SimpleLayout from "../layouts/SimpleLayout";
+import AboutApp from "../pages/AboutApp";
+import AboutDev from "../pages/AboutDev";
+
+function AppRoutes() {
+  return (
+    <Routes>
+      {/* -------- MainLayout ------------ */}
+      <Route element={<MainLayout />}>
+        <Route path={frontRoutes.pages.home} element={<Home />} />
+        <Route path={frontRoutes.pages.teachers.index}>
+          <Route index element={<TeachersList />} />
+          <Route path={frontRoutes.pages.teachers.add} element={<TeachersForm />} />
+          <Route path={frontRoutes.pages.teachers.edit} element={<TeachersForm />} />
+        </Route>
+        <Route path={frontRoutes.pages.meeting} element={<Meeting />} />
+      </Route>
+      {/* ------------------- SimpleLayout ------------- */}
+      <Route element={<SimpleLayout />}>
+        <Route path={frontRoutes.pages.aboutApp} element={<AboutApp />} />
+        <Route path={frontRoutes.pages.aboutDev} element={<AboutDev />} />
+      </Route>
+    </Routes>
+  );
+}
+
+export default AppRoutes;

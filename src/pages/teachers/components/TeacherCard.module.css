@@ -1,0 +1,31 @@
+.card {
+  border: 4px solid gray;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  /* 12/16 */
+  display: flex;
+  column-gap: 0.1875rem;
+  /* 3/16 */
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightgray;
+  box-shadow: 5px -5px 5px 0px rgba(117, 117, 117, 0.76);
+  -webkit-box-shadow: 5px -5px 5px 0px rgba(117, 117, 117, 0.76);
+  -moz-box-shadow: 5px -5px 5px 0px rgba(117, 117, 117, 0.76);
+}
+
+.card_selected {
+  border: 4px solid green;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  /* 12/16 */
+  display: flex;
+  column-gap: 0.1875rem;
+  /* 3/16 */
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightgray;
+  box-shadow: 4px -6px 5px 0px rgba(173, 247, 60, 0.76);
+  -webkit-box-shadow: 4px -6px 5px 0px rgba(173, 247, 60, 0.76);
+  -moz-box-shadow: 4px -6px 5px 0px rgba(173, 247, 60, 0.76);
+}

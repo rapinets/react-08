@@ -8,6 +8,7 @@ import TeachersForm from "../pages/teachers/TeachersForm";
 import SimpleLayout from "../layouts/SimpleLayout";
 import AboutApp from "../pages/AboutApp";
 import AboutDev from "../pages/AboutDev";
+import Page404 from "../pages/Page404";
 
 function AppRoutes() {
   return (
@@ -26,6 +27,7 @@ function AppRoutes() {
       <Route element={<SimpleLayout />}>
         <Route path={frontRoutes.pages.aboutApp} element={<AboutApp />} />
         <Route path={frontRoutes.pages.aboutDev} element={<AboutDev />} />
+        <Route path="*" element={<Page404 />} />
       </Route>
     </Routes>
   );

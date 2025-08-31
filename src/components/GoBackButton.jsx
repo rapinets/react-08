@@ -13,8 +13,7 @@ function GoBackButton({ path }) {
     content = (
       <button onClick={() => goTeachersList()}>Повернутися до списку вчителів</button>
     )
-  }
-  if (path === '/about-app' || path === '/about-dev') {
+  } else {
     content = (
       <button onClick={() => goHome()}>На головну</button>
     )
